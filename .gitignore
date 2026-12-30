@@ -1,0 +1,25 @@
+# macOS & Editor
+.DS_Store
+
+# Secrets & local runtime data
+client_secret*.json
+*token*.json
+*.db
+*.db-wal
+*.db-shm
+.env
+env
+
+# Go build outputs
+backend/fldsmdfr
+backend/fldsmdfr-*
+
+# Xcode user/build artifacts
+**/xcuserdata/
+**/DerivedData/
+*.xcworkspace/xcuserdata/
+.build/
+
+# Deployment & Planning
+backend/deploy/
+docs/*.md
