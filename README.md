@@ -31,7 +31,7 @@ QUIC Tuning Benchmark
 ```
 
 
-Okay, ikik, essentially everything but 1800px looks a bit rough. Thats why I put the asterisks next to the 1800px GET :). Fortunately, this is good enough though with a few client side changes.
+Okay, ikik, for photos, essentially everything but 1800px looks a bit rough. Thats why I put the asterisks next to the 1800px GET :). Fortunately, this is good enough though with a few client side changes.
 - Just cache thumbnails on device to get 0 network latency on zoomed-out display. These are tiny. With my 4k photos, they use <120MB.
 - Prefetching!!! On user photo click, load the photo. Then, load the row after and before. This gets us to nearly 0 network latency on linear scrolling.
 - Most photo apps (eg Apple photos) already display photos at lower resolution. Lets do this and we can just put the og photo in cold storage async and forget about Full size photos.
