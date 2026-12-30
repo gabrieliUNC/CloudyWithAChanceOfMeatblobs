@@ -46,3 +46,12 @@ QUIC Tuning Benchmark Reads with fast client
   Video Range Seeks    [HTTP/3] 10 ok (0 err)  10.49 MB in  0.39s ->  27.00 MB/s ( 216.0 Mbps) | ttfb_p50= 19.8ms p50= 33.1ms p95= 55.5ms
 ```
 much better.
+
+
+Potentially More Stuff
+- connection pooling
+- push reads to edge on cloudflare
+- use standard swift libs for caching / prefetching
+- better batching of requests
+- priority processing
+- distribute across multiple hosts
