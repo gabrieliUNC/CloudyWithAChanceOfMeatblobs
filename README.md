@@ -15,7 +15,7 @@ So here we are. time to chef up our own, completely free, remote blob storage im
 Ideally what I want is off-device storage that doesn't feel like it is off-device. Here are some metrics that are hopefully convincing. Especially since we don't need a remote media app to be *that* responsive.
 - seamless scroll / swipes with cached data.
 - 1 RTT TTFB GETs and 2 RTT TTFB PUTs.
-  - By tuning the quic server congestion and flow control a bit, we can achieve ~2 RTT GETs for our 1800 px(400kB) downsamples while not overloading our client prefetching.
+  - By tuning the quic server congestion and flow control a bit, we can achieve ~2-3 RTT GETs for our 1800 px(400kB) downsamples while not overloading our client prefetching.
       - ps I spent a lot of time messing around with initcwd and pacinggain here but its a bit challenging to bump these too much without overloading the phone buffers, especially with the prefetching I want.
 - Video streaming with 1 RTT TTFB and throughput limited by network bandwidth.
 
